@@ -1,4 +1,4 @@
-<b>Welcome to Ghent!</b> <br>
+<b>Welcome to Cutting Garden Ghent!</b> <br>
 
 We are excited to host you here at the department of Experimental Psychology for the Cutting Gardens 2023 (M)EEG Methods conference. We will be hosting talks and workshops on EEG methods, with a special focus on machine learning methods and their application in a scientific context. The program will be a mix of online talks offered by the [CuttingGardens](https://cuttinggardens2023.org/) organization, and locally invited speakers. Plus, we offer a series of tutorials on [MNE-python](https://mne.tools/stable/index.html). <br>
 
