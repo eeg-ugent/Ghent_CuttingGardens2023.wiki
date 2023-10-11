@@ -6,7 +6,7 @@ Thank you! <brbr/>
 
 The local organizing team
 
-![image](https://github.com/eeg-ugent/Ghent_CuttingGardens2023/assets/49645511/398ccd16-58f6-4d71-8232-dfbfca96797a)
+![image](https://github.com/eeg-ugent/Ghent_CuttingGardens2023/assets/49645511/398ccd16-58f6-4d71-8232-dfbfca96797a)<br>
 From left to right: Mengqiao, Tabitha, Roos, Raquel, Sven, Josh & Daniele
 
  
