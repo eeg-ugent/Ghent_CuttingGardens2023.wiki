@@ -1,6 +1,6 @@
 If you wish to participate in the tutorials, please run through these instructions to make sure you have the required python prerequisites and data sets ready on your own machine. This way you can fully focus on the usage of MNE-python during the tutorials, without having to wait for any installation to complete. If you run into any problems while following the steps outlined below, feel free to contact sven.wientjes@ugent.be. Problems are common, so please do not hesitate to reach out.
 
-### 2.1. Install MNE
+### 1. Install MNE
 - Download [Anaconda Navigator](https://www.anaconda.com/download) by surfing to the linked page and clicking the green "Download" button and install. ![DownloadButton](https://github.com/eeg-ugent/Ghent_CuttingGardens2023/assets/36112808/af304350-d4ea-47a2-9e0f-456617e67c92)
 - Open the "Anaconda Prompt (anaconda3)" program now installed on your machine from your Start menu. 
 ![image](https://github.com/eeg-ugent/Ghent_CuttingGardens2023/assets/43963848/2af2b920-d71e-46ad-a119-f7a2730f14a6) </br>
@@ -10,7 +10,7 @@ This is not the Anaconda Navigator! The Anaconda Prompt should open a command te
 - Install MNE and all its core dependencies into this new environment by running `conda install -n MNE-EEG -c conda-forge mne-base`.
   - (Note: Some recent issues with anaconda which I ran into myself can give you an error "OpenSSL appears to be unavailable on this machine". The solution can be found [here](https://github.com/conda/conda/issues/11795#issuecomment-1680167888).)
 
-### 2.2. Run MNE in Spyder
+### 2. Run MNE in Spyder
 - During our tutorials, we will be using [Spyder](https://www.spyder-ide.org/), which is an "integrated development environment (IDE)". An IDE allows you to easily write long scripts, while executing code on the fly, and visualizing data currently loaded in memory. This is very convenient when working with EEG data.
 - To make our MNE-EEG environment work in Spyder, we have to install the relevant "spyder kernel" in our environment. You can do this by opening a new "Anaconda Prompt (anaconda3)" terminal. Then, navigate to the MNE-EEG environment by running `conda activate MNE-EEG`. We can install the kernel by running `conda install -n MNE-EEG -c conda-forge spyder-kernels=2.1`.
 - The actual spyder program itself is installed automatically in the `(base)` environment. We can open it by navigating back to base by running `conda activate base` and then running `spyder`.
@@ -25,5 +25,5 @@ This is not the Anaconda Navigator! The Anaconda Prompt should open a command te
 - You can test whether mne is currently working in Spyder by running `import mne` in the Spyder console.
   - (Note: If the Spyder console gives an error saying "your python environment doesn't have the `spyder-kernels` module...", you can install the required version of the spyder kernel by opening a new "Anaconda Prompt (anaconda3)", running `conda activate MNE-EEG`, and installing the correct version `conda install -n MNE-EEG spyder-kernels=...`, replacing the `...` with the version as listed by Spyder.) ![afbeelding](https://github.com/eeg-ugent/Ghent_CuttingGardens2023/assets/36112808/0b3efcff-a78a-4bf7-af11-4786025f69c2)
 
-### 2.3 Download datasets
+### 3 Download datasets
 - ...
