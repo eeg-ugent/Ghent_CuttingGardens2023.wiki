@@ -9,6 +9,7 @@ The local organizing team <br><br>
 <i>From left to right: Mengqiao, Tabitha, Roos, Raquel, Sven, Josh & Daniele</i>
 
  
-# Links
-
+# Overview of information
+[Program of the conference](https://github.com/eeg-ugent/Ghent_CuttingGardens2023/wiki/1.-Program-of-the-conference)
+[Program of the conference](https://github.com/eeg-ugent/Ghent_CuttingGardens2023/wiki/1.-Program-of-the-conference)
 
