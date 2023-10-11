@@ -1,4 +1,3 @@
-
 ![image](https://github.com/eeg-ugent/Ghent_CuttingGardens2023/assets/49645511/f7cff269-4a12-4670-a0dd-9ed646bc05f1)
 
 Monday 16-10
