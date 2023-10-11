@@ -4,7 +4,7 @@ We are excited to host you here at the department of Experimental Psychology for
 
 In the menu to the right you can find all the information about the conference. If you have any questions or suggestions before or during the event, please don’t hesitate to approach us in person or post your comment or question on the forum. We encourage you to join the forum as this will be our main channel of communication during the event. <br>
 
-If you are taking part in the MNE workshops, we strongly encourage you to go through the [preparations](https://github.com/eeg-ugent/Ghent_CuttingGardens2023/wiki/4.-Preparation-for-MNE-workshops) beforehand. While we have an hour planned before the start of the workshop to solve any potential installation and related issues, that might not be enough time to get the whole group ready if everyone starts from scratch that morning.
+If you are taking part in the MNE workshops, we strongly encourage you to go through the [preparations](https://github.com/eeg-ugent/Ghent_CuttingGardens2023/wiki/4.-Preparation-for-MNE-workshops) beforehand. While we have an hour planned before the start of the workshop on Monday and Tuesday to solve any potential installation and related issues, that might not be enough time to get the whole group ready if everyone starts from scratch that morning.
 
 Thank you! <br>
 
