@@ -1,10 +1,10 @@
-Welcome to Ghent! <brbr>
+<b>Welcome to Ghent!</b> <br>
 
-We are excited to host you here at the department of Experimental Psychology for the Cutting Gardens 2023 (M)EEG Methods conference. On this wiki you can find the program and some information. If you have any questions or suggestions before or during the event, please don’t hesitate to approach us in person or post your comment or question on the forum. We encourage you to join the forum as this will be our main channel of communication during the event. Thank you! <brbr>
+We are excited to host you here at the department of Experimental Psychology for the Cutting Gardens 2023 (M)EEG Methods conference. On this wiki you can find the program and some information. If you have any questions or suggestions before or during the event, please don’t hesitate to approach us in person or post your comment or question on the forum. We encourage you to join the forum as this will be our main channel of communication during the event. Thank you! <br>
 
-The local organizing team
+The local organizing team <br><br>
 
 ![image](https://github.com/eeg-ugent/Ghent_CuttingGardens2023/assets/49645511/398ccd16-58f6-4d71-8232-dfbfca96797a)<br>
-From left to right: Mengqiao, Tabitha, Roos, Raquel, Sven, Josh & Daniele
+<i>From left to right: Mengqiao, Tabitha, Roos, Raquel, Sven, Josh & Daniele</i>
 
  
