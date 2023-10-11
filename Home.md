@@ -1,6 +1,6 @@
 <b>Welcome to Ghent!</b> <br>
 
-We are excited to host you here at the department of Experimental Psychology for the Cutting Gardens 2023 (M)EEG Methods conference. On this wiki you can find the program and some information. If you have any questions or suggestions before or during the event, please don’t hesitate to approach us in person or post your comment or question on the forum. We encourage you to join the forum as this will be our main channel of communication during the event. Thank you! <br>
+We are excited to host you here at the department of Experimental Psychology for the Cutting Gardens 2023 (M)EEG Methods conference. On this wiki you can find all information about the conference (see a list of topics below). If you have any questions or suggestions before or during the event, please don’t hesitate to approach us in person or post your comment or question on the forum. We encourage you to join the forum as this will be our main channel of communication during the event. Thank you! <br>
 
 The local organizing team <br><br><br>
 
