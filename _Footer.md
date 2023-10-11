@@ -1,5 +1,5 @@
 ## Quick navigation
-[Home](https://github.com/eeg-ugent/Ghent_CuttingGardens2023/wiki)
+[Home](https://github.com/eeg-ugent/Ghent_CuttingGardens2023/wiki) <br>
 [1. Conference program](https://github.com/eeg-ugent/Ghent_CuttingGardens2023/wiki/1.-Conference-program) <br>
 [2. Getting to the venue](https://github.com/eeg-ugent/Ghent_CuttingGardens2023/wiki/2.-Getting-to-the-venue) <br>
 [3. Talks and posters](https://github.com/eeg-ugent/Ghent_CuttingGardens2023/wiki/3.-Talks-and-posters) <br>
