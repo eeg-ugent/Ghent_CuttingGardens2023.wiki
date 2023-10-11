@@ -11,8 +11,9 @@ Thank you! <br>
 The local organizing team <br>
 
 ![image](https://github.com/eeg-ugent/Ghent_CuttingGardens2023/assets/49645511/398ccd16-58f6-4d71-8232-dfbfca96797a)<br>
-<i>From left to right: Mengqiao, Tabitha, Roos, Raquel, Sven, Josh & Daniele</i>
+<i>From left to right: Mengqiao, Tabitha, Roos, Raquel, Sven, Josh & Daniele</i><br><br>
 
+---
 
 ## Quick menu
 [1. Conference program](https://github.com/eeg-ugent/Ghent_CuttingGardens2023/wiki/1.-Conference-program) <br>
